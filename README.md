@@ -7,7 +7,7 @@
 ## 🌐 About Me
 I'm a passionate software developer based in **Johannesburg, South Africa**, specializing in building scalable and innovative applications. I enjoy turning complex problems into elegant solutions and continuously learning new technologies to improve my craft.  
 
-Currently, I work at **CAPACITI**, focusing on developing modern applications with a strong emphasis on **user experience and efficiency**.
+Currently, I'm focusing on developing modern applications with a strong emphasis on **user experience and efficiency**.
 
 ---
 
